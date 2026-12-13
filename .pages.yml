@@ -1,0 +1,30 @@
+media:
+  input: blog/media
+  output: media
+
+content:
+  - name: posts
+    label: Blog posts
+    type: file
+    path: blog/posts.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: summary
+        label: Summary
+        type: text
+      - name: draft
+        label: Draft (hide from blog)
+        type: boolean
+        default: false
+      - name: body
+        label: Content
+        type: rich-text
