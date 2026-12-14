@@ -4,5 +4,12 @@
     "date": "2026-12-13",
     "draft": false,
     "body": "Welcome! This is my blog! I'm going to be posting in here for updates, upcoming things, and general things overall."
+  },
+  {
+    "title": "Update",
+    "date": "2026-12-14",
+    "summary": "About the Recent Inactivity",
+    "draft": false,
+    "body": "Hello! So, I'm aware that I've been away for quite a while, and I want to make a small post about it. I've been trying to make new projects, I've been thinking, I've been planning, etc. Currently, I am training, exporting GGUF models, abliterating, and evaluating model *all* on my CPU. At FP16/BF16 precision, my CPU only has a peak of 0.5 TFLOPS. I am planning to either A, get a CUDA capable GPU, or B, manufacture a proper ROCm bridge for my AMD GPU, so I can actually train on a GPU. So, due to all of this, I might be away for a while, and I don't know when I will upload a new model."
   }
 ]
